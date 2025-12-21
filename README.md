@@ -19,5 +19,3 @@ python -m Erli.cli < input.txt
 ```bash
 python -m unittest discover -s Erli/tests
 ```
-
-# ERLI
